@@ -12,4 +12,6 @@ aws s3 sync \
   s3://cellpainting-gallery/cpg0003-rosetta/broad/workspace/preprocessed_data .
 ```
 
-
+**Workflow:**
+- Download data using the steps above
+- Run `curate_data.ipynb` for initial data and metadata curation
