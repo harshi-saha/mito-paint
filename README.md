@@ -15,3 +15,5 @@ aws s3 sync \
 **Workflow:**
 - Download data using the steps above
 - Run `curate_data.ipynb` for initial data and metadata curation
+- Run `LINCS_proc_data.ipynb` to further process LINCS data
+- Run `BRAY_proc_data.ipynb` to further process BRAY data
