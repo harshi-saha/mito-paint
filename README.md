@@ -11,7 +11,7 @@ aws s3 sync \
   --no-sign-request \
   s3://cellpainting-gallery/cpg0003-rosetta/broad/workspace/preprocessed_data .
 ```
-- Also downlaod the `idmap.xlsx` file at this [link](https://github.com/carpenter-singh-lab/2022_Haghighi_NatureMethods/blob/main/idmap.xlsx) to convert L1000 probe names to gene names in `curate_data.ipynb`
+- Also download the `idmap.xlsx` file at this [link](https://github.com/carpenter-singh-lab/2022_Haghighi_NatureMethods/blob/main/idmap.xlsx) to convert L1000 probe names to gene names in `curate_data.ipynb`
 
 **Workflow:**
 - Download data using the steps above
