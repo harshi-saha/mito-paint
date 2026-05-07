@@ -23,4 +23,4 @@ aws s3 sync \
 - All models are stored in `classification_models.py` for predicting mitochondrial fragmentation class using L1000 data and L1000 + Morgan Fingerprint data
 - Run `LINCS_mito_classification.ipynb` and `BRAY_mito_classification.ipynb` for classification on perturbation id and dosage pair aggregated records for LINCS and BRAY respectively
 - Run `GEN_mito_classification.ipynb` for external validation in BRAY of classification models trained on LINCS for perturbation id and dosage pair aggregated records
-- Run `FULL_mito_classification.ipynb` for classification on perturbation id and dosage pair records across replicates
+- Run `FULL_mito_classification.ipynb` for classification on perturbation id and dosage pair records across replicates in LINCS
