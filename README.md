@@ -18,3 +18,9 @@ aws s3 sync \
 - Run `curate_data.ipynb` for initial data and metadata curation
 - Run `LINCS_proc_data.ipynb` to further process LINCS data
 - Run `BRAY_proc_data.ipynb` to further process BRAY data
+
+**Classification Scripts:**
+- All models are stored in `classification_models.py` for predicting mitochondrial fragmentation class using L1000 data and L1000 + Morgan Fingerprint data
+- Run `LINCS_mito_classification.ipynb` and `BRAY_mito_classification.ipynb` for classification on perturbation id and dosage pair aggregated records for LINCS and BRAY respectively
+- Run `GEN_mito_classification.ipynb` for external validation in BRAY of classification models trained on LINCS for perturbation id and dosage pair aggregated records
+- Run `FULL_mito_classification.ipynb` for classification on perturbation id and dosage pair records across replicates
