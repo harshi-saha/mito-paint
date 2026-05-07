@@ -18,6 +18,7 @@ aws s3 sync \
 - Run `curate_data.ipynb` for initial data and metadata curation
 - Run `LINCS_proc_data.ipynb` to further process LINCS data
 - Run `BRAY_proc_data.ipynb` to further process BRAY data
+- Run scripts for classification and regression as described below
 
 **Classification Scripts:**
 - All models are stored in `classification_models.py` for predicting mitochondrial fragmentation class using L1000 data and L1000 + Morgan Fingerprint data
