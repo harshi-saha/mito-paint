@@ -25,3 +25,10 @@ aws s3 sync \
 - Run `LINCS_mito_classification.ipynb` and `BRAY_mito_classification.ipynb` for classification on perturbation id and dosage pair aggregated records for LINCS and BRAY respectively
 - Run `GEN_mito_classification.ipynb` for external validation in BRAY of classification models trained on LINCS for perturbation id and dosage pair aggregated records
 - Run `FULL_mito_classification.ipynb` for classification on perturbation id and dosage pair records across replicates in LINCS
+
+**Regression Scripts:**
+- All models are stored in `regression_models.py` for predicting mitochondrial granularity 1 and granularity 16 values using L1000 data and L1000 + Morgan Fingerprint data
+- Run `LINCS_{gran1 or gran16}_regression.ipynb` and `BRAY_{gran1 or gran16}_regression.ipynb` for regression on perturbation id and dosage pair aggregated records for LINCS and BRAY respectively
+- Run `GEN_{gran1 or gran16}_regression.ipynb` for external validation in BRAY of regression models trained on LINCS for perturbation id and dosage pair aggregated records
+- Run `FULL_{gran1 or gran16}_regression.ipynb` for regression on perturbation id and dosage pair records across replicates in LINCS
+
